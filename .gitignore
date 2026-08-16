@@ -1,0 +1,18 @@
+# Vim swap files
+*.swp
+*.swo
+*.swn
+
+# Python
+__pycache__/
+*.pyc
+.venv
+uv.lock
+
+# Local environment / secrets
+.DS_Store
+
+# IDE
+*.code-workspace
+config.bat
+node_modules
